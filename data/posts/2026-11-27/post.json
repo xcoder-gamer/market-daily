@@ -1,0 +1,379 @@
+{
+ "date": "2026-11-27",
+ "source": "fallback",
+ "facts": {
+  "date": "2026-11-27",
+  "source": "fallback",
+  "indices": {
+   "nifty50": {
+    "name": "NIFTY 50",
+    "date": "2026-11-27",
+    "last": 25607.19921875,
+    "change": -277.30078125,
+    "change_pct": -1.071300512855189,
+    "changes": {
+     "1d": -1.071300512855189,
+     "1w": 0.3641034034068902,
+     "1m": 12.560354372026072,
+     "6m": 7.081714897008395,
+     "1y": -1.1688574640662641
+    },
+    "ma": {
+     "20": 24869.71748046875,
+     "50": 23660.1698828125,
+     "200": 24003.318466796874
+    },
+    "rsi14": 65.98021156777062,
+    "high52": 26373.19921875,
+    "low52": 22179.900390625,
+    "from_high_pct": -2.9044637082004554,
+    "from_low_pct": 15.452273309458375,
+    "range_pos": 81.73275906638615,
+    "range_is_partial": false,
+    "vol": {
+     "daily_pct": 1.0686659771794444,
+     "annual_pct": 16.964546461275823
+    },
+    "similar": {
+     "date": "2026-02-26",
+     "close": 25496.55078125
+    }
+   },
+   "sensex": {
+    "name": "SENSEX",
+    "date": "2026-11-27",
+    "last": 83339.2578125,
+    "change": -989.3359375,
+    "change_pct": -1.1731915516496993,
+    "changes": {
+     "1d": -1.1731915516496993,
+     "1w": 0.3824393156010242,
+     "1m": 13.234730585958697,
+     "6m": 9.64291976702809,
+     "1y": -1.5751954646859856
+    },
+    "ma": {
+     "20": 80650.12578125,
+     "50": 76293.25546875,
+     "200": 77103.5155859375
+    },
+    "rsi14": 67.29608244589849,
+    "high52": 86159.0234375,
+    "low52": 71292.8828125,
+    "from_high_pct": -3.272745572662472,
+    "from_low_pct": 16.897023271848767,
+    "range_pos": 81.03229549532128,
+    "range_is_partial": false,
+    "vol": {
+     "daily_pct": 1.0999492729648541,
+     "annual_pct": 17.46115338630784
+    },
+    "similar": {
+     "date": "2026-02-23",
+     "close": 83294.65625
+    }
+   },
+   "banknifty": {
+    "name": "BANK NIFTY",
+    "date": "2026-11-27",
+    "last": 63040.8984375,
+    "change": -494.40234375,
+    "change_pct": -0.7781537785619519,
+    "changes": {
+     "1d": -0.7781537785619519,
+     "1w": -0.03504679843965297,
+     "1m": 16.79669672838373,
+     "6m": 14.426541760217226,
+     "1y": 7.031750722632291
+    },
+    "ma": {
+     "20": 60122.4572265625,
+     "50": 57186.930703125,
+     "200": 56823.880703125
+    },
+    "rsi14": 66.44067732758634,
+    "high52": 65193.3984375,
+    "low52": 49954.8515625,
+    "from_high_pct": -3.301714669873468,
+    "from_low_pct": 26.195747691548355,
+    "range_pos": 85.874637406987,
+    "range_is_partial": false,
+    "vol": {
+     "daily_pct": 1.4394936525914086,
+     "annual_pct": 22.851253311677254
+    },
+    "similar": null
+   },
+   "niftyit": {
+    "name": "NIFTY IT",
+    "date": "2026-11-27",
+    "last": 32758.099609375,
+    "change": -628.849609375,
+    "change_pct": -1.8835192315859728,
+    "changes": {
+     "1d": -1.8835192315859728,
+     "1w": 5.946581964047448,
+     "1m": 1.7665738446179136,
+     "6m": 13.042771742412484,
+     "1y": -8.942548420130148
+    },
+    "ma": {
+     "20": 32175.36259765625,
+     "50": 30591.52609375,
+     "200": 30111.45380859375
+    },
+    "rsi14": 59.02350806564025,
+    "high52": 40301.3984375,
+    "low52": 25699.099609375,
+    "from_high_pct": -18.71721359700026,
+    "from_low_pct": 27.467888398023433,
+    "range_pos": 48.34170347482477,
+    "range_is_partial": false,
+    "vol": {
+     "daily_pct": 1.5203895234832328,
+     "annual_pct": 24.13543545050779
+    },
+    "similar": {
+     "date": "2026-02-18",
+     "close": 32668.30078125
+    }
+   }
+  },
+  "gainers": [
+   {
+    "symbol": "BEL",
+    "change_pct": 1.72,
+    "last": 411.45
+   },
+   {
+    "symbol": "JSWSTEEL",
+    "change_pct": 1.4,
+    "last": 1321.2
+   },
+   {
+    "symbol": "TITAN",
+    "change_pct": 0.95,
+    "last": 4675.3
+   },
+   {
+    "symbol": "HINDALCO",
+    "change_pct": 0.82,
+    "last": 923.0
+   },
+   {
+    "symbol": "SBILIFE",
+    "change_pct": 0.74,
+    "last": 1856.0
+   }
+  ],
+  "losers": [
+   {
+    "symbol": "SHRIRAMFIN",
+    "change_pct": -3.99,
+    "last": 923.5
+   },
+   {
+    "symbol": "BAJAJ-AUTO",
+    "change_pct": -3.36,
+    "last": 10485.0
+   },
+   {
+    "symbol": "HCLTECH",
+    "change_pct": -3.03,
+    "last": 1424.1
+   },
+   {
+    "symbol": "INFY",
+    "change_pct": -2.68,
+    "last": 1151.3
+   },
+   {
+    "symbol": "TCS",
+    "change_pct": -2.57,
+    "last": 2572.5
+   }
+  ],
+  "commodities": {
+   "gold": {
+    "name": "Gold (USD/oz)",
+    "last": 3651.1,
+    "change_pct": 0.32
+   },
+   "silver": {
+    "name": "Silver (USD/oz)",
+    "last": 43.19,
+    "change_pct": 0.04
+   },
+   "crude": {
+    "name": "Crude oil WTI (USD/bbl)",
+    "last": 82.37,
+    "change_pct": -0.85
+   },
+   "usdinr": {
+    "name": "USD/INR",
+    "last": 92.29,
+    "change_pct": -0.17
+   }
+  }
+ },
+ "meta": {
+  "en": {
+   "method": "template",
+   "attempts": 0,
+   "violations": [],
+   "note": "no ANTHROPIC_API_KEY; used template"
+  },
+  "hi": {
+   "method": "template",
+   "attempts": 0,
+   "violations": [],
+   "note": "no ANTHROPIC_API_KEY; used template"
+  }
+ },
+ "en": {
+  "title": "NIFTY 50 closes lower at 25,607.20 (-1.07%): market wrap for 27 Nov 2026",
+  "summary": [
+   "NIFTY 50 ended down 1.07% at 25,607.20; SENSEX -1.17%, BANK NIFTY -0.78%, NIFTY IT -1.88%.",
+   "It sits 2.9% below its 52-week high, and RSI is 66 (in the middle zone)."
+  ],
+  "what_happened": [
+   "NIFTY 50 closed at 25,607.20 (-1.07%). SENSEX closed at 83,339.26 (-1.17%). BANK NIFTY closed at 63,040.90 (-0.78%). NIFTY IT closed at 32,758.10 (-1.88%).",
+   "Top NIFTY 50 gainers: BEL (+1.72%), JSWSTEEL (+1.40%), TITAN (+0.95%). Top losers: SHRIRAMFIN (-3.99%), BAJAJ-AUTO (-3.36%), HCLTECH (-3.03%).",
+   "Elsewhere: Gold (USD/oz) 3,651.10 (+0.32%); Silver (USD/oz) 43.19 (+0.04%); Crude oil WTI (USD/bbl) 82.37 (-0.85%); USD/INR 92.29 (-0.17%)."
+  ],
+  "history": [
+   "Over the past week, month, six months and year, NIFTY 50 has moved +0.36%, +12.56%, +7.08% and -1.17%.",
+   "Its 52-week range is 22,179.90 to 26,373.20; today's close is at 82% of that range, 2.9% below the high and 15.5% above the low.",
+   "The index closed above its 20-day average (24,869.72), above its 50-day average (23,660.17), above its 200-day average (24,003.32). Moving averages describe the recent trend; they do not forecast it.",
+   "Last time NIFTY 50 closed near this level was on 26 Feb 2026 (around 25,497).",
+   "Volatility over the last 20 sessions averaged 1.07% a day, or about 17% annualised."
+  ],
+  "news": [
+   {
+    "title": "Oil Steadies After First Monthly Drop Since June as Supply Rises",
+    "impact": "neutral",
+    "why": "Included for context. Headlines like this can shift sentiment, but a single headline rarely tells the whole story.",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/oil-steadies-after-first-monthly-drop-since-june-as-supply-rises-11796081171613.html"
+   },
+   {
+    "title": "Raw sugar consolidates last weeks strong gains, cocoa plunges",
+    "impact": "neutral",
+    "why": "Included for context. Headlines like this can shift sentiment, but a single headline rarely tells the whole story.",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/raw-sugar-consolidates-last-weeks-strong-gains-cocoa-plunges-11796069383524.html"
+   },
+   {
+    "title": "Wall Street climbs; Alphabet and other AI stocks rebound",
+    "impact": "neutral",
+    "why": "Included for context. Headlines like this can shift sentiment, but a single headline rarely tells the whole story.",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/wall-street-climbs-alphabet-and-other-ai-stocks-rebound-11796067180633.html"
+   },
+   {
+    "title": "American Dream Bondholders to Get 37% of Interest Due to Them",
+    "impact": "neutral",
+    "why": "Included for context. Headlines like this can shift sentiment, but a single headline rarely tells the whole story.",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/american-dream-bondholders-to-get-37-of-interest-due-to-them-11796065698449.html"
+   },
+   {
+    "title": "Copper Posts Worst Month Since 2011 as Dollar Adds to Pressure",
+    "impact": "neutral",
+    "why": "Included for context. Headlines like this can shift sentiment, but a single headline rarely tells the whole story.",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/copper-posts-worst-month-since-2011-as-dollar-adds-to-pressure-11796064827820.html"
+   }
+  ],
+  "pov": {
+   "bull": [
+    "NIFTY 50 is above its 200-day average, which some readers take as a sign the longer trend is intact.",
+    "Over six months the index is +7.08%, which shows participation has been broad enough to build gains.",
+    "One optimistic reading is that steady company earnings and regular domestic investor inflows have often supported markets."
+   ],
+   "bear": [
+    "One cautious reading is that global events, higher crude oil or sharp currency moves can unsettle markets quickly."
+   ],
+   "closing": "These are only observations, not advice. Please do your own analysis before making any decision."
+  },
+  "watch": [
+   "Global cues: how US and Asian markets open, since Indian markets often respond to them.",
+   "FII and DII flows, which the exchanges publish after the close.",
+   "Crude oil and USD/INR, which affect inflation expectations and company costs.",
+   "How NIFTY 50 behaves around its 20-day average (24,869.72), a short-term support/resistance reference many chart readers use."
+  ]
+ },
+ "hi": {
+  "title": "NIFTY 50 25,607.20 पर बंद, गिरावट -1.07%: 27 नवंबर 2026 का बाज़ार सार",
+  "summary": [
+   "NIFTY 50 25,607.20 पर बंद हुआ, 1.07% की गिरावट; SENSEX -1.17%, BANK NIFTY -0.78%, NIFTY IT -1.88%।",
+   "यह अपने 52 हफ़्ते के उच्च स्तर से 2.9% नीचे है, और RSI 66 है (बीच के क्षेत्र में)।"
+  ],
+  "what_happened": [
+   "NIFTY 50 25,607.20 पर बंद (-1.07%)। SENSEX 83,339.26 पर बंद (-1.17%)। BANK NIFTY 63,040.90 पर बंद (-0.78%)। NIFTY IT 32,758.10 पर बंद (-1.88%)।",
+   "NIFTY 50 के टॉप गेनर: BEL (+1.72%), JSWSTEEL (+1.40%), TITAN (+0.95%)। टॉप लूज़र: SHRIRAMFIN (-3.99%), BAJAJ-AUTO (-3.36%), HCLTECH (-3.03%)।",
+   "बाकी बाज़ार: Gold (USD/oz) 3,651.10 (+0.32%); Silver (USD/oz) 43.19 (+0.04%); Crude oil WTI (USD/bbl) 82.37 (-0.85%); USD/INR 92.29 (-0.17%)।"
+  ],
+  "history": [
+   "पिछले हफ़्ते, महीने, छह महीने और साल में NIFTY 50 का बदलाव +0.36%, +12.56%, +7.08% और -1.17% रहा है।",
+   "इसकी 52 हफ़्ते की रेंज 22,179.90 से 26,373.20 है; आज का बंद भाव इस रेंज के 82% पर है, यानी उच्च स्तर से 2.9% नीचे और निम्न स्तर से 15.5% ऊपर।",
+   "सूचकांक 20 दिन के औसत (24,869.72) से ऊपर, 50 दिन के औसत (23,660.17) से ऊपर, 200 दिन के औसत (24,003.32) से ऊपर बंद हुआ। मूविंग एवरेज हाल का रुझान बताते हैं, भविष्य का अनुमान नहीं।",
+   "पिछली बार NIFTY 50 इस स्तर के आसपास 26 फ़रवरी 2026 को बंद हुआ था (लगभग 25,497)।",
+   "पिछले 20 सत्रों में रोज़ का उतार-चढ़ाव औसतन 1.07% रहा, यानी सालाना आधार पर लगभग 17%।"
+  ],
+  "news": [
+   {
+    "title": "Oil Steadies After First Monthly Drop Since June as Supply Rises",
+    "impact": "neutral",
+    "why": "संदर्भ के लिए शामिल। ऐसी ख़बरें माहौल बदल सकती हैं, पर अकेली हेडलाइन पूरी कहानी कम ही बताती है।",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/oil-steadies-after-first-monthly-drop-since-june-as-supply-rises-11796081171613.html"
+   },
+   {
+    "title": "Raw sugar consolidates last weeks strong gains, cocoa plunges",
+    "impact": "neutral",
+    "why": "संदर्भ के लिए शामिल। ऐसी ख़बरें माहौल बदल सकती हैं, पर अकेली हेडलाइन पूरी कहानी कम ही बताती है।",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/raw-sugar-consolidates-last-weeks-strong-gains-cocoa-plunges-11796069383524.html"
+   },
+   {
+    "title": "Wall Street climbs; Alphabet and other AI stocks rebound",
+    "impact": "neutral",
+    "why": "संदर्भ के लिए शामिल। ऐसी ख़बरें माहौल बदल सकती हैं, पर अकेली हेडलाइन पूरी कहानी कम ही बताती है।",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/wall-street-climbs-alphabet-and-other-ai-stocks-rebound-11796067180633.html"
+   },
+   {
+    "title": "American Dream Bondholders to Get 37% of Interest Due to Them",
+    "impact": "neutral",
+    "why": "संदर्भ के लिए शामिल। ऐसी ख़बरें माहौल बदल सकती हैं, पर अकेली हेडलाइन पूरी कहानी कम ही बताती है।",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/american-dream-bondholders-to-get-37-of-interest-due-to-them-11796065698449.html"
+   },
+   {
+    "title": "Copper Posts Worst Month Since 2011 as Dollar Adds to Pressure",
+    "impact": "neutral",
+    "why": "संदर्भ के लिए शामिल। ऐसी ख़बरें माहौल बदल सकती हैं, पर अकेली हेडलाइन पूरी कहानी कम ही बताती है।",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/copper-posts-worst-month-since-2011-as-dollar-adds-to-pressure-11796064827820.html"
+   }
+  ],
+  "pov": {
+   "bull": [
+    "NIFTY 50 अपने 200 दिन के औसत से ऊपर है, जिसे कुछ लोग लंबे रुझान के मज़बूत रहने का संकेत मानते हैं।",
+    "छह महीने में सूचकांक +7.08% रहा है, जो बताता है कि बढ़त को काफ़ी लोगों का साथ मिला।",
+    "उम्मीद वाला एक नज़रिया यह है कि कंपनियों की स्थिर कमाई और घरेलू निवेशकों के नियमित निवेश ने अक्सर बाज़ार को सहारा दिया है।"
+   ],
+   "bear": [
+    "सावधानी वाला एक नज़रिया यह है कि वैश्विक घटनाएँ, कच्चे तेल की महँगाई या रुपये की तेज़ चाल बाज़ार को जल्दी बेचैन कर सकती हैं।"
+   ],
+   "closing": "ये केवल मेरे अवलोकन हैं, सलाह नहीं। कोई भी निर्णय लेने से पहले कृपया अपना विश्लेषण खुद करें।"
+  },
+  "watch": [
+   "वैश्विक संकेत: अमेरिकी और एशियाई बाज़ार कैसे खुलते हैं, क्योंकि भारतीय बाज़ार अक्सर उन पर प्रतिक्रिया देता है।",
+   "FII और DII का प्रवाह, जिसे एक्सचेंज बंद होने के बाद जारी करते हैं।",
+   "कच्चा तेल और USD/INR, जो महँगाई की उम्मीदों और कंपनियों की लागत पर असर डालते हैं।",
+   "NIFTY 50 अपने 20 दिन के औसत (24,869.72) के आसपास कैसा व्यवहार करता है, जिसे कई चार्ट-पाठक छोटी अवधि का सपोर्ट/रेसिस्टेंस मानते हैं।"
+  ]
+ }
+}
