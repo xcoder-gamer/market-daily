@@ -1,0 +1,381 @@
+{
+ "date": "2026-12-07",
+ "source": "fallback",
+ "facts": {
+  "date": "2026-12-07",
+  "source": "fallback",
+  "indices": {
+   "nifty50": {
+    "name": "NIFTY 50",
+    "date": "2026-12-07",
+    "last": 25921.19921875,
+    "change": 222.298828125,
+    "change_pct": 0.865012995677028,
+    "changes": {
+     "1d": 0.865012995677028,
+     "1w": -0.8770429518618283,
+     "1m": 8.18259827107115,
+     "6m": 10.696060495406146,
+     "1y": -1.0841377661395701
+    },
+    "ma": {
+     "20": 25531.9025390625,
+     "50": 23965.887890625,
+     "200": 24003.88646484375
+    },
+    "rsi14": 64.77031838456466,
+    "high52": 26373.19921875,
+    "low52": 22179.900390625,
+    "from_high_pct": -1.7138610915229835,
+    "from_low_pct": 16.867969477925925,
+    "range_pos": 89.2208969947866,
+    "range_is_partial": false,
+    "vol": {
+     "daily_pct": 1.06936732639002,
+     "annual_pct": 16.97568003483619
+    },
+    "similar": {
+     "date": "2026-02-18",
+     "close": 25819.349609375
+    }
+   },
+   "sensex": {
+    "name": "SENSEX",
+    "date": "2026-12-07",
+    "last": 84478.1328125,
+    "change": 681.1953125,
+    "change_pct": 0.8129119426351306,
+    "changes": {
+     "1d": 0.8129119426351306,
+     "1w": -0.6385369206935998,
+     "1m": 9.284093845731078,
+     "6m": 13.606944509087505,
+     "1y": -1.3215529780616353
+    },
+    "ma": {
+     "20": 82997.356640625,
+     "50": 77462.04203125,
+     "200": 77110.975078125
+    },
+    "rsi14": 65.86849427354268,
+    "high52": 86159.0234375,
+    "low52": 71292.8828125,
+    "from_high_pct": -1.9509165238152049,
+    "from_low_pct": 18.49448287100013,
+    "range_pos": 88.69316073754011,
+    "range_is_partial": false,
+    "vol": {
+     "daily_pct": 1.0738102647172307,
+     "annual_pct": 17.04620949426137
+    },
+    "similar": {
+     "date": "2026-02-11",
+     "close": 84233.640625
+    }
+   },
+   "banknifty": {
+    "name": "BANK NIFTY",
+    "date": "2026-12-07",
+    "last": 64265.6015625,
+    "change": 146.8515625,
+    "change_pct": 0.22903060727166302,
+    "changes": {
+     "1d": 0.22903060727166302,
+     "1w": -0.80501594464083,
+     "1m": 14.937331466055115,
+     "6m": 18.33574651455354,
+     "1y": 7.958518243204793
+    },
+    "ma": {
+     "20": 62651.1923828125,
+     "50": 58131.189765625,
+     "200": 56933.5674609375
+    },
+    "rsi14": 65.5813747727874,
+    "high52": 65193.3984375,
+    "low52": 49954.8515625,
+    "from_high_pct": -1.4231454368642371,
+    "from_low_pct": 28.647367677782796,
+    "range_pos": 93.9115134624672,
+    "range_is_partial": false,
+    "vol": {
+     "daily_pct": 1.488379525868406,
+     "annual_pct": 23.627292491568177
+    },
+    "similar": null
+   },
+   "niftyit": {
+    "name": "NIFTY IT",
+    "date": "2026-12-07",
+    "last": 34444.0,
+    "change": 1520.1015625,
+    "change_pct": 4.617015707862282,
+    "changes": {
+     "1d": 4.617015707862282,
+     "1w": 2.9908428331153036,
+     "1m": 7.429689383201787,
+     "6m": 17.553908313123134,
+     "1y": -7.816493259307721
+    },
+    "ma": {
+     "20": 32404.48486328125,
+     "50": 31089.196015625,
+     "200": 30033.53181640625
+    },
+    "rsi14": 65.92803819806196,
+    "high52": 40301.3984375,
+    "low52": 25699.099609375,
+    "from_high_pct": -14.533983098834003,
+    "from_low_pct": 34.028041929666955,
+    "range_pos": 59.88714854801999,
+    "range_is_partial": false,
+    "vol": {
+     "daily_pct": 1.83279017319024,
+     "annual_pct": 29.094642021746257
+    },
+    "similar": {
+     "date": "2025-09-25",
+     "close": 34548.30078125
+    }
+   }
+  },
+  "gainers": [
+   {
+    "symbol": "TECHM",
+    "change_pct": 5.38,
+    "last": 963.05
+   },
+   {
+    "symbol": "HCLTECH",
+    "change_pct": 5.09,
+    "last": 1512.0
+   },
+   {
+    "symbol": "TCS",
+    "change_pct": 4.66,
+    "last": 2664.6
+   },
+   {
+    "symbol": "INFY",
+    "change_pct": 4.32,
+    "last": 1221.9
+   },
+   {
+    "symbol": "DRREDDY",
+    "change_pct": 3.86,
+    "last": 1437.0
+   }
+  ],
+  "losers": [
+   {
+    "symbol": "KOTAKBANK",
+    "change_pct": -1.42,
+    "last": 522.4
+   },
+   {
+    "symbol": "TRENT",
+    "change_pct": -0.99,
+    "last": 3321.1
+   },
+   {
+    "symbol": "ASIANPAINT",
+    "change_pct": -0.9,
+    "last": 2553.0
+   },
+   {
+    "symbol": "ICICIBANK",
+    "change_pct": -0.65,
+    "last": 1652.2
+   },
+   {
+    "symbol": "M&M",
+    "change_pct": -0.44,
+    "last": 3370.0
+   }
+  ],
+  "commodities": {
+   "gold": {
+    "name": "Gold (USD/oz)",
+    "last": 3783.1,
+    "change_pct": -0.04
+   },
+   "silver": {
+    "name": "Silver (USD/oz)",
+    "last": 45.22,
+    "change_pct": 1.3
+   },
+   "crude": {
+    "name": "Crude oil WTI (USD/bbl)",
+    "last": 82.28,
+    "change_pct": 0.85
+   },
+   "usdinr": {
+    "name": "USD/INR",
+    "last": 92.53,
+    "change_pct": -0.48
+   }
+  }
+ },
+ "meta": {
+  "en": {
+   "method": "template",
+   "attempts": 0,
+   "violations": [],
+   "note": "no ANTHROPIC_API_KEY; used template"
+  },
+  "hi": {
+   "method": "template",
+   "attempts": 0,
+   "violations": [],
+   "note": "no ANTHROPIC_API_KEY; used template"
+  }
+ },
+ "en": {
+  "title": "NIFTY 50 closes higher at 25,921.20 (+0.87%): market wrap for 7 Dec 2026",
+  "summary": [
+   "NIFTY 50 ended up 0.87% at 25,921.20; SENSEX +0.81%, BANK NIFTY +0.23%, NIFTY IT +4.62%.",
+   "It sits 1.7% below its 52-week high, and RSI is 65 (in the middle zone)."
+  ],
+  "what_happened": [
+   "NIFTY 50 closed at 25,921.20 (+0.87%). SENSEX closed at 84,478.13 (+0.81%). BANK NIFTY closed at 64,265.60 (+0.23%). NIFTY IT closed at 34,444.00 (+4.62%).",
+   "Top NIFTY 50 gainers: TECHM (+5.38%), HCLTECH (+5.09%), TCS (+4.66%). Top losers: KOTAKBANK (-1.42%), TRENT (-0.99%), ASIANPAINT (-0.90%).",
+   "Elsewhere: Gold (USD/oz) 3,783.10 (-0.04%); Silver (USD/oz) 45.22 (+1.30%); Crude oil WTI (USD/bbl) 82.28 (+0.85%); USD/INR 92.53 (-0.48%)."
+  ],
+  "history": [
+   "Over the past week, month, six months and year, NIFTY 50 has moved -0.88%, +8.18%, +10.70% and -1.08%.",
+   "Its 52-week range is 22,179.90 to 26,373.20; today's close is at 89% of that range, 1.7% below the high and 16.9% above the low.",
+   "The index closed above its 20-day average (25,531.90), above its 50-day average (23,965.89), above its 200-day average (24,003.89). Moving averages describe the recent trend; they do not forecast it.",
+   "Last time NIFTY 50 closed near this level was on 18 Feb 2026 (around 25,819).",
+   "Volatility over the last 20 sessions averaged 1.07% a day, or about 17% annualised."
+  ],
+  "news": [
+   {
+    "title": "SEC Pauses NYSE Bid to Kick Off Tiny Firms After Legal Fight",
+    "impact": "neutral",
+    "why": "Included for context. Headlines like this can shift sentiment, but a single headline rarely tells the whole story.",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/sec-pauses-nyse-bid-to-kick-off-tiny-firms-after-legal-fight-11796767267563.html"
+   },
+   {
+    "title": "Australia Private Credit Flows Sink 65% as Sector Loses Luster",
+    "impact": "neutral",
+    "why": "Included for context. Headlines like this can shift sentiment, but a single headline rarely tells the whole story.",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/australia-private-credit-flows-sink-65-as-sector-loses-luster-11796763145421.html"
+   },
+   {
+    "title": "Bitcoin Pares Losses on Anthropic Move as $35,000 Puts Draw Bids",
+    "impact": "neutral",
+    "why": "Included for context. Headlines like this can shift sentiment, but a single headline rarely tells the whole story.",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/bitcoin-pares-losses-on-anthropic-move-as-35-000-puts-draw-bids-11796758938413.html"
+   },
+   {
+    "title": "Gold edges down as traders brace for Feds final rate decision of the year",
+    "impact": "neutral",
+    "why": "Included for context. Headlines like this can shift sentiment, but a single headline rarely tells the whole story.",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/gold-edges-down-as-traders-brace-for-feds-final-rate-decision-of-the-year-11796757274082.html"
+   },
+   {
+    "title": "SEC Crackdown on Foreign Stock Manipulation Cites More Brokers",
+    "impact": "neutral",
+    "why": "Included for context. Headlines like this can shift sentiment, but a single headline rarely tells the whole story.",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/sec-crackdown-on-foreign-stock-manipulation-cites-more-brokers-11796756774489.html"
+   }
+  ],
+  "pov": {
+   "bull": [
+    "NIFTY 50 is above its 200-day average, which some readers take as a sign the longer trend is intact.",
+    "RSI at 65 is in the middle zone, so the recent move does not look stretched.",
+    "Over six months the index is +10.70%, which shows participation has been broad enough to build gains.",
+    "One optimistic reading is that steady company earnings and regular domestic investor inflows have often supported markets."
+   ],
+   "bear": [
+    "One cautious reading is that global events, higher crude oil or sharp currency moves can unsettle markets quickly."
+   ],
+   "closing": "These are only observations, not advice. Please do your own analysis before making any decision."
+  },
+  "watch": [
+   "Global cues: how US and Asian markets open, since Indian markets often respond to them.",
+   "FII and DII flows, which the exchanges publish after the close.",
+   "Crude oil and USD/INR, which affect inflation expectations and company costs.",
+   "How NIFTY 50 behaves around its 20-day average (25,531.90), a short-term support/resistance reference many chart readers use."
+  ]
+ },
+ "hi": {
+  "title": "NIFTY 50 25,921.20 पर बंद, बढ़त +0.87%: 7 दिसंबर 2026 का बाज़ार सार",
+  "summary": [
+   "NIFTY 50 25,921.20 पर बंद हुआ, 0.87% की बढ़त; SENSEX +0.81%, BANK NIFTY +0.23%, NIFTY IT +4.62%।",
+   "यह अपने 52 हफ़्ते के उच्च स्तर से 1.7% नीचे है, और RSI 65 है (बीच के क्षेत्र में)।"
+  ],
+  "what_happened": [
+   "NIFTY 50 25,921.20 पर बंद (+0.87%)। SENSEX 84,478.13 पर बंद (+0.81%)। BANK NIFTY 64,265.60 पर बंद (+0.23%)। NIFTY IT 34,444.00 पर बंद (+4.62%)।",
+   "NIFTY 50 के टॉप गेनर: TECHM (+5.38%), HCLTECH (+5.09%), TCS (+4.66%)। टॉप लूज़र: KOTAKBANK (-1.42%), TRENT (-0.99%), ASIANPAINT (-0.90%)।",
+   "बाकी बाज़ार: Gold (USD/oz) 3,783.10 (-0.04%); Silver (USD/oz) 45.22 (+1.30%); Crude oil WTI (USD/bbl) 82.28 (+0.85%); USD/INR 92.53 (-0.48%)।"
+  ],
+  "history": [
+   "पिछले हफ़्ते, महीने, छह महीने और साल में NIFTY 50 का बदलाव -0.88%, +8.18%, +10.70% और -1.08% रहा है।",
+   "इसकी 52 हफ़्ते की रेंज 22,179.90 से 26,373.20 है; आज का बंद भाव इस रेंज के 89% पर है, यानी उच्च स्तर से 1.7% नीचे और निम्न स्तर से 16.9% ऊपर।",
+   "सूचकांक 20 दिन के औसत (25,531.90) से ऊपर, 50 दिन के औसत (23,965.89) से ऊपर, 200 दिन के औसत (24,003.89) से ऊपर बंद हुआ। मूविंग एवरेज हाल का रुझान बताते हैं, भविष्य का अनुमान नहीं।",
+   "पिछली बार NIFTY 50 इस स्तर के आसपास 18 फ़रवरी 2026 को बंद हुआ था (लगभग 25,819)।",
+   "पिछले 20 सत्रों में रोज़ का उतार-चढ़ाव औसतन 1.07% रहा, यानी सालाना आधार पर लगभग 17%।"
+  ],
+  "news": [
+   {
+    "title": "SEC Pauses NYSE Bid to Kick Off Tiny Firms After Legal Fight",
+    "impact": "neutral",
+    "why": "संदर्भ के लिए शामिल। ऐसी ख़बरें माहौल बदल सकती हैं, पर अकेली हेडलाइन पूरी कहानी कम ही बताती है।",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/sec-pauses-nyse-bid-to-kick-off-tiny-firms-after-legal-fight-11796767267563.html"
+   },
+   {
+    "title": "Australia Private Credit Flows Sink 65% as Sector Loses Luster",
+    "impact": "neutral",
+    "why": "संदर्भ के लिए शामिल। ऐसी ख़बरें माहौल बदल सकती हैं, पर अकेली हेडलाइन पूरी कहानी कम ही बताती है।",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/australia-private-credit-flows-sink-65-as-sector-loses-luster-11796763145421.html"
+   },
+   {
+    "title": "Bitcoin Pares Losses on Anthropic Move as $35,000 Puts Draw Bids",
+    "impact": "neutral",
+    "why": "संदर्भ के लिए शामिल। ऐसी ख़बरें माहौल बदल सकती हैं, पर अकेली हेडलाइन पूरी कहानी कम ही बताती है।",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/bitcoin-pares-losses-on-anthropic-move-as-35-000-puts-draw-bids-11796758938413.html"
+   },
+   {
+    "title": "Gold edges down as traders brace for Feds final rate decision of the year",
+    "impact": "neutral",
+    "why": "संदर्भ के लिए शामिल। ऐसी ख़बरें माहौल बदल सकती हैं, पर अकेली हेडलाइन पूरी कहानी कम ही बताती है।",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/gold-edges-down-as-traders-brace-for-feds-final-rate-decision-of-the-year-11796757274082.html"
+   },
+   {
+    "title": "SEC Crackdown on Foreign Stock Manipulation Cites More Brokers",
+    "impact": "neutral",
+    "why": "संदर्भ के लिए शामिल। ऐसी ख़बरें माहौल बदल सकती हैं, पर अकेली हेडलाइन पूरी कहानी कम ही बताती है।",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/sec-crackdown-on-foreign-stock-manipulation-cites-more-brokers-11796756774489.html"
+   }
+  ],
+  "pov": {
+   "bull": [
+    "NIFTY 50 अपने 200 दिन के औसत से ऊपर है, जिसे कुछ लोग लंबे रुझान के मज़बूत रहने का संकेत मानते हैं।",
+    "RSI 65 पर बीच के क्षेत्र में है, यानी हाल की चाल ज़्यादा खिंची हुई नहीं दिखती।",
+    "छह महीने में सूचकांक +10.70% रहा है, जो बताता है कि बढ़त को काफ़ी लोगों का साथ मिला।",
+    "उम्मीद वाला एक नज़रिया यह है कि कंपनियों की स्थिर कमाई और घरेलू निवेशकों के नियमित निवेश ने अक्सर बाज़ार को सहारा दिया है।"
+   ],
+   "bear": [
+    "सावधानी वाला एक नज़रिया यह है कि वैश्विक घटनाएँ, कच्चे तेल की महँगाई या रुपये की तेज़ चाल बाज़ार को जल्दी बेचैन कर सकती हैं।"
+   ],
+   "closing": "ये केवल मेरे अवलोकन हैं, सलाह नहीं। कोई भी निर्णय लेने से पहले कृपया अपना विश्लेषण खुद करें।"
+  },
+  "watch": [
+   "वैश्विक संकेत: अमेरिकी और एशियाई बाज़ार कैसे खुलते हैं, क्योंकि भारतीय बाज़ार अक्सर उन पर प्रतिक्रिया देता है।",
+   "FII और DII का प्रवाह, जिसे एक्सचेंज बंद होने के बाद जारी करते हैं।",
+   "कच्चा तेल और USD/INR, जो महँगाई की उम्मीदों और कंपनियों की लागत पर असर डालते हैं।",
+   "NIFTY 50 अपने 20 दिन के औसत (25,531.90) के आसपास कैसा व्यवहार करता है, जिसे कई चार्ट-पाठक छोटी अवधि का सपोर्ट/रेसिस्टेंस मानते हैं।"
+  ]
+ }
+}
