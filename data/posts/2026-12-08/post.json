@@ -1,0 +1,381 @@
+{
+ "date": "2026-12-08",
+ "source": "fallback",
+ "facts": {
+  "date": "2026-12-08",
+  "source": "fallback",
+  "indices": {
+   "nifty50": {
+    "name": "NIFTY 50",
+    "date": "2026-12-08",
+    "last": 25935.349609375,
+    "change": 14.150390625,
+    "change_pct": 0.054590030752765806,
+    "changes": {
+     "1d": 0.054590030752765806,
+     "1w": 0.16258912795805713,
+     "1m": 5.700667664909709,
+     "6m": 10.99278236338941,
+     "1y": -1.0688357235485113
+    },
+    "ma": {
+     "20": 25577.1525390625,
+     "50": 24015.6588671875,
+     "200": 24004.527216796876
+    },
+    "rsi14": 64.94394017047325,
+    "high52": 26373.19921875,
+    "low52": 22179.900390625,
+    "from_high_pct": -1.6602066580671426,
+    "from_low_pct": 16.93176773840406,
+    "range_pos": 89.55834946848324,
+    "range_is_partial": false,
+    "vol": {
+     "daily_pct": 0.9890652200462451,
+     "annual_pct": 15.700923615994444
+    },
+    "similar": {
+     "date": "2026-02-18",
+     "close": 25819.349609375
+    }
+   },
+   "sensex": {
+    "name": "SENSEX",
+    "date": "2026-12-08",
+    "last": 84406.9375,
+    "change": -71.1953125,
+    "change_pct": -0.08427661707204326,
+    "changes": {
+     "1d": -0.08427661707204326,
+     "1w": -0.09012529691134752,
+     "1m": 6.426590827666856,
+     "6m": 13.689568972302645,
+     "1y": -1.5322438717673026
+    },
+    "ma": {
+     "20": 83166.30234375,
+     "50": 77653.61578125,
+     "200": 77114.63515625
+    },
+    "rsi14": 65.38585724380277,
+    "high52": 86159.0234375,
+    "low52": 71292.8828125,
+    "from_high_pct": -2.03354897443907,
+    "from_low_pct": 18.394619729419425,
+    "range_pos": 88.21425155528556,
+    "range_is_partial": false,
+    "vol": {
+     "daily_pct": 0.9845451952731965,
+     "annual_pct": 15.629170447178419
+    },
+    "similar": {
+     "date": "2026-02-11",
+     "close": 84233.640625
+    }
+   },
+   "banknifty": {
+    "name": "BANK NIFTY",
+    "date": "2026-12-08",
+    "last": 64155.6484375,
+    "change": -109.953125,
+    "change_pct": -0.1710917229850728,
+    "changes": {
+     "1d": -0.1710917229850728,
+     "1w": -0.019327911007116505,
+     "1m": 11.046558721151388,
+     "6m": 17.724886460077528,
+     "1y": 7.396296113929557
+    },
+    "ma": {
+     "20": 62904.6748046875,
+     "50": 58283.324765625,
+     "200": 56950.646953125
+    },
+    "rsi14": 64.80382989197281,
+    "high52": 65193.3984375,
+    "low52": 49954.8515625,
+    "from_high_pct": -1.591802275800791,
+    "from_low_pct": 28.427262679847942,
+    "range_pos": 93.18996746531975,
+    "range_is_partial": false,
+    "vol": {
+     "daily_pct": 1.4385814268582464,
+     "annual_pct": 22.83677217710025
+    },
+    "similar": null
+   },
+   "niftyit": {
+    "name": "NIFTY IT",
+    "date": "2026-12-08",
+    "last": 34655.8984375,
+    "change": 211.8984375,
+    "change_pct": 0.6151969501219323,
+    "changes": {
+     "1d": 0.6151969501219323,
+     "1w": 4.091303735686136,
+     "1m": 5.536436729241334,
+     "6m": 19.460665709122438,
+     "1y": -7.451743658340748
+    },
+    "ma": {
+     "20": 32488.38486328125,
+     "50": 31215.63296875,
+     "200": 30041.0103125
+    },
+    "rsi14": 66.95026158526514,
+    "high52": 40301.3984375,
+    "low52": 25699.099609375,
+    "from_high_pct": -14.008198769467327,
+    "from_low_pct": 34.85257835592641,
+    "range_pos": 61.338279222676974,
+    "range_is_partial": false,
+    "vol": {
+     "daily_pct": 1.8342057451778346,
+     "annual_pct": 29.117113530398765
+    },
+    "similar": {
+     "date": "2025-10-07",
+     "close": 34709.44921875
+    }
+   }
+  },
+  "gainers": [
+   {
+    "symbol": "TITAN",
+    "change_pct": 3.43,
+    "last": 4828.7
+   },
+   {
+    "symbol": "HCLTECH",
+    "change_pct": 2.84,
+    "last": 1555.0
+   },
+   {
+    "symbol": "ULTRACEMCO",
+    "change_pct": 1.96,
+    "last": 12307.0
+   },
+   {
+    "symbol": "BAJAJFINSV",
+    "change_pct": 1.95,
+    "last": 1834.3
+   },
+   {
+    "symbol": "TATASTEEL",
+    "change_pct": 1.91,
+    "last": 165.6
+   }
+  ],
+  "losers": [
+   {
+    "symbol": "BEL",
+    "change_pct": -2.77,
+    "last": 409.25
+   },
+   {
+    "symbol": "NTPC",
+    "change_pct": -1.9,
+    "last": 322.5
+   },
+   {
+    "symbol": "AXISBANK",
+    "change_pct": -1.86,
+    "last": 1427.0
+   },
+   {
+    "symbol": "ADANIENT",
+    "change_pct": -1.8,
+    "last": 2566.8
+   },
+   {
+    "symbol": "MAXHEALTH",
+    "change_pct": -1.52,
+    "last": 1072.2
+   }
+  ],
+  "commodities": {
+   "gold": {
+    "name": "Gold (USD/oz)",
+    "last": 3828.2,
+    "change_pct": 0.82
+   },
+   "silver": {
+    "name": "Silver (USD/oz)",
+    "last": 46.31,
+    "change_pct": 3.07
+   },
+   "crude": {
+    "name": "Crude oil WTI (USD/bbl)",
+    "last": 81.94,
+    "change_pct": -0.43
+   },
+   "usdinr": {
+    "name": "USD/INR",
+    "last": 92.43,
+    "change_pct": -0.12
+   }
+  }
+ },
+ "meta": {
+  "en": {
+   "method": "template",
+   "attempts": 0,
+   "violations": [],
+   "note": "no ANTHROPIC_API_KEY; used template"
+  },
+  "hi": {
+   "method": "template",
+   "attempts": 0,
+   "violations": [],
+   "note": "no ANTHROPIC_API_KEY; used template"
+  }
+ },
+ "en": {
+  "title": "NIFTY 50 closes higher at 25,935.35 (+0.05%): market wrap for 8 Dec 2026",
+  "summary": [
+   "NIFTY 50 ended up 0.05% at 25,935.35; SENSEX -0.08%, BANK NIFTY -0.17%, NIFTY IT +0.62%.",
+   "It sits 1.7% below its 52-week high, and RSI is 65 (in the middle zone)."
+  ],
+  "what_happened": [
+   "NIFTY 50 closed at 25,935.35 (+0.05%). SENSEX closed at 84,406.94 (-0.08%). BANK NIFTY closed at 64,155.65 (-0.17%). NIFTY IT closed at 34,655.90 (+0.62%).",
+   "Top NIFTY 50 gainers: TITAN (+3.43%), HCLTECH (+2.84%), ULTRACEMCO (+1.96%). Top losers: BEL (-2.77%), NTPC (-1.90%), AXISBANK (-1.86%).",
+   "Elsewhere: Gold (USD/oz) 3,828.20 (+0.82%); Silver (USD/oz) 46.31 (+3.07%); Crude oil WTI (USD/bbl) 81.94 (-0.43%); USD/INR 92.43 (-0.12%)."
+  ],
+  "history": [
+   "Over the past week, month, six months and year, NIFTY 50 has moved +0.16%, +5.70%, +10.99% and -1.07%.",
+   "Its 52-week range is 22,179.90 to 26,373.20; today's close is at 90% of that range, 1.7% below the high and 16.9% above the low.",
+   "The index closed above its 20-day average (25,577.15), above its 50-day average (24,015.66), above its 200-day average (24,004.53). Moving averages describe the recent trend; they do not forecast it.",
+   "Last time NIFTY 50 closed near this level was on 18 Feb 2026 (around 25,819).",
+   "Volatility over the last 20 sessions averaged 0.99% a day, or about 16% annualised."
+  ],
+  "news": [
+   {
+    "title": "Stock market outlook today, 10 Dec:Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+    "impact": "neutral",
+    "why": "Included for context. Headlines like this can shift sentiment, but a single headline rarely tells the whole story.",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-10-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cue-11796863440292.html"
+   },
+   {
+    "title": "‘Kumbh-like frenzy’ in markets, but earnings growth could keep returns afloat: Raamdeo Agrawal",
+    "impact": "neutral",
+    "why": "Included for context. Headlines like this can shift sentiment, but a single headline rarely tells the whole story.",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/stock-market-news/kumbhlike-frenzy-in-markets-but-earnings-growth-could-keep-returns-afloat-raamdeo-agrawal-11796812437179.html"
+   },
+   {
+    "title": "Global Market Today: Asian stocks rise as Fed seen less hawkish, Nvidia gains",
+    "impact": "neutral",
+    "why": "Included for context. Headlines like this can shift sentiment, but a single headline rarely tells the whole story.",
+    "source": "Economic Times",
+    "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-fed-seen-less-hawkish-nvidia-gains/articleshow/136608046.cms"
+   },
+   {
+    "title": "Nvidia shares rise after it files its delayed quarterly report, slashes CEO Huang's pay",
+    "impact": "neutral",
+    "why": "Included for context. Headlines like this can shift sentiment, but a single headline rarely tells the whole story.",
+    "source": "Economic Times",
+    "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-shares-rise-after-it-files-its-delayed-quarterly-report-slashes-ceo-huangs-pay/articleshow/136608004.cms"
+   },
+   {
+    "title": "Stock recommendations for 10 December from MarketSmith India",
+    "impact": "neutral",
+    "why": "Included for context. Headlines like this can shift sentiment, but a single headline rarely tells the whole story.",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-10-december-from-marketsmith-india-11796822950235.html"
+   }
+  ],
+  "pov": {
+   "bull": [
+    "NIFTY 50 is above its 200-day average, which some readers take as a sign the longer trend is intact.",
+    "RSI at 65 is in the middle zone, so the recent move does not look stretched.",
+    "Over six months the index is +10.99%, which shows participation has been broad enough to build gains.",
+    "One optimistic reading is that steady company earnings and regular domestic investor inflows have often supported markets."
+   ],
+   "bear": [
+    "One cautious reading is that global events, higher crude oil or sharp currency moves can unsettle markets quickly."
+   ],
+   "closing": "These are only observations, not advice. Please do your own analysis before making any decision."
+  },
+  "watch": [
+   "Global cues: how US and Asian markets open, since Indian markets often respond to them.",
+   "FII and DII flows, which the exchanges publish after the close.",
+   "Crude oil and USD/INR, which affect inflation expectations and company costs.",
+   "How NIFTY 50 behaves around its 20-day average (25,577.15), a short-term support/resistance reference many chart readers use."
+  ]
+ },
+ "hi": {
+  "title": "NIFTY 50 25,935.35 पर बंद, बढ़त +0.05%: 8 दिसंबर 2026 का बाज़ार सार",
+  "summary": [
+   "NIFTY 50 25,935.35 पर बंद हुआ, 0.05% की बढ़त; SENSEX -0.08%, BANK NIFTY -0.17%, NIFTY IT +0.62%।",
+   "यह अपने 52 हफ़्ते के उच्च स्तर से 1.7% नीचे है, और RSI 65 है (बीच के क्षेत्र में)।"
+  ],
+  "what_happened": [
+   "NIFTY 50 25,935.35 पर बंद (+0.05%)। SENSEX 84,406.94 पर बंद (-0.08%)। BANK NIFTY 64,155.65 पर बंद (-0.17%)। NIFTY IT 34,655.90 पर बंद (+0.62%)।",
+   "NIFTY 50 के टॉप गेनर: TITAN (+3.43%), HCLTECH (+2.84%), ULTRACEMCO (+1.96%)। टॉप लूज़र: BEL (-2.77%), NTPC (-1.90%), AXISBANK (-1.86%)।",
+   "बाकी बाज़ार: Gold (USD/oz) 3,828.20 (+0.82%); Silver (USD/oz) 46.31 (+3.07%); Crude oil WTI (USD/bbl) 81.94 (-0.43%); USD/INR 92.43 (-0.12%)।"
+  ],
+  "history": [
+   "पिछले हफ़्ते, महीने, छह महीने और साल में NIFTY 50 का बदलाव +0.16%, +5.70%, +10.99% और -1.07% रहा है।",
+   "इसकी 52 हफ़्ते की रेंज 22,179.90 से 26,373.20 है; आज का बंद भाव इस रेंज के 90% पर है, यानी उच्च स्तर से 1.7% नीचे और निम्न स्तर से 16.9% ऊपर।",
+   "सूचकांक 20 दिन के औसत (25,577.15) से ऊपर, 50 दिन के औसत (24,015.66) से ऊपर, 200 दिन के औसत (24,004.53) से ऊपर बंद हुआ। मूविंग एवरेज हाल का रुझान बताते हैं, भविष्य का अनुमान नहीं।",
+   "पिछली बार NIFTY 50 इस स्तर के आसपास 18 फ़रवरी 2026 को बंद हुआ था (लगभग 25,819)।",
+   "पिछले 20 सत्रों में रोज़ का उतार-चढ़ाव औसतन 0.99% रहा, यानी सालाना आधार पर लगभग 16%।"
+  ],
+  "news": [
+   {
+    "title": "Stock market outlook today, 10 Dec:Sensex, Nifty prediction-DJIA, S&amp;P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+    "impact": "neutral",
+    "why": "संदर्भ के लिए शामिल। ऐसी ख़बरें माहौल बदल सकती हैं, पर अकेली हेडलाइन पूरी कहानी कम ही बताती है।",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/stock-market-news/stock-market-outlook-today-10-dec-sensex-nifty-prediction-djia-s-p-nasdaq-gift-nifty-kospi-nikkei-taiwan-cue-11796863440292.html"
+   },
+   {
+    "title": "‘Kumbh-like frenzy’ in markets, but earnings growth could keep returns afloat: Raamdeo Agrawal",
+    "impact": "neutral",
+    "why": "संदर्भ के लिए शामिल। ऐसी ख़बरें माहौल बदल सकती हैं, पर अकेली हेडलाइन पूरी कहानी कम ही बताती है।",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/stock-market-news/kumbhlike-frenzy-in-markets-but-earnings-growth-could-keep-returns-afloat-raamdeo-agrawal-11796812437179.html"
+   },
+   {
+    "title": "Global Market Today: Asian stocks rise as Fed seen less hawkish, Nvidia gains",
+    "impact": "neutral",
+    "why": "संदर्भ के लिए शामिल। ऐसी ख़बरें माहौल बदल सकती हैं, पर अकेली हेडलाइन पूरी कहानी कम ही बताती है।",
+    "source": "Economic Times",
+    "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-fed-seen-less-hawkish-nvidia-gains/articleshow/136608046.cms"
+   },
+   {
+    "title": "Nvidia shares rise after it files its delayed quarterly report, slashes CEO Huang's pay",
+    "impact": "neutral",
+    "why": "संदर्भ के लिए शामिल। ऐसी ख़बरें माहौल बदल सकती हैं, पर अकेली हेडलाइन पूरी कहानी कम ही बताती है।",
+    "source": "Economic Times",
+    "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-shares-rise-after-it-files-its-delayed-quarterly-report-slashes-ceo-huangs-pay/articleshow/136608004.cms"
+   },
+   {
+    "title": "Stock recommendations for 10 December from MarketSmith India",
+    "impact": "neutral",
+    "why": "संदर्भ के लिए शामिल। ऐसी ख़बरें माहौल बदल सकती हैं, पर अकेली हेडलाइन पूरी कहानी कम ही बताती है।",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-10-december-from-marketsmith-india-11796822950235.html"
+   }
+  ],
+  "pov": {
+   "bull": [
+    "NIFTY 50 अपने 200 दिन के औसत से ऊपर है, जिसे कुछ लोग लंबे रुझान के मज़बूत रहने का संकेत मानते हैं।",
+    "RSI 65 पर बीच के क्षेत्र में है, यानी हाल की चाल ज़्यादा खिंची हुई नहीं दिखती।",
+    "छह महीने में सूचकांक +10.99% रहा है, जो बताता है कि बढ़त को काफ़ी लोगों का साथ मिला।",
+    "उम्मीद वाला एक नज़रिया यह है कि कंपनियों की स्थिर कमाई और घरेलू निवेशकों के नियमित निवेश ने अक्सर बाज़ार को सहारा दिया है।"
+   ],
+   "bear": [
+    "सावधानी वाला एक नज़रिया यह है कि वैश्विक घटनाएँ, कच्चे तेल की महँगाई या रुपये की तेज़ चाल बाज़ार को जल्दी बेचैन कर सकती हैं।"
+   ],
+   "closing": "ये केवल मेरे अवलोकन हैं, सलाह नहीं। कोई भी निर्णय लेने से पहले कृपया अपना विश्लेषण खुद करें।"
+  },
+  "watch": [
+   "वैश्विक संकेत: अमेरिकी और एशियाई बाज़ार कैसे खुलते हैं, क्योंकि भारतीय बाज़ार अक्सर उन पर प्रतिक्रिया देता है।",
+   "FII और DII का प्रवाह, जिसे एक्सचेंज बंद होने के बाद जारी करते हैं।",
+   "कच्चा तेल और USD/INR, जो महँगाई की उम्मीदों और कंपनियों की लागत पर असर डालते हैं।",
+   "NIFTY 50 अपने 20 दिन के औसत (25,577.15) के आसपास कैसा व्यवहार करता है, जिसे कई चार्ट-पाठक छोटी अवधि का सपोर्ट/रेसिस्टेंस मानते हैं।"
+  ]
+ }
+}
