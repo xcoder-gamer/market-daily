@@ -1,0 +1,384 @@
+{
+ "date": "2026-12-29",
+ "source": "fallback",
+ "facts": {
+  "date": "2026-12-29",
+  "source": "fallback",
+  "indices": {
+   "nifty50": {
+    "name": "NIFTY 50",
+    "date": "2026-12-29",
+    "last": 25274.849609375,
+    "change": -115.80078125,
+    "change_pct": -0.4560764670004547,
+    "changes": {
+     "1d": -0.4560764670004547,
+     "1w": -1.125479121144779,
+     "1m": -1.2978756736958919,
+     "6m": 5.06671769776772,
+     "1y": -2.1058547262453153
+    },
+    "ma": {
+     "20": 25687.95244140625,
+     "50": 24852.7439453125,
+     "200": 24023.828212890625
+    },
+    "rsi14": 46.15576506840336,
+    "high52": 26373.19921875,
+    "low52": 22179.900390625,
+    "from_high_pct": -4.164643053976292,
+    "from_low_pct": 13.95384633944603,
+    "range_pos": 73.80702748851986,
+    "range_is_partial": false,
+    "vol": {
+     "daily_pct": 0.5757355030364414,
+     "annual_pct": 9.13951777191058
+    },
+    "similar": {
+     "date": "2026-11-23",
+     "close": 25349.650390625
+    }
+   },
+   "sensex": {
+    "name": "SENSEX",
+    "date": "2026-12-29",
+    "last": 82181.9765625,
+    "change": -337.1015625,
+    "change_pct": -0.40851348580186464,
+    "changes": {
+     "1d": -0.40851348580186464,
+     "1w": -1.3158890877401075,
+     "1m": -1.3886387764619812,
+     "6m": 6.590761242939913,
+     "1y": -2.8118280041778965
+    },
+    "ma": {
+     "20": 83645.812109375,
+     "50": 80687.4384375,
+     "200": 77212.87390625
+    },
+    "rsi14": 46.06770138499084,
+    "high52": 85883.5,
+    "low52": 71292.8828125,
+    "from_high_pct": -4.309935479457638,
+    "from_low_pct": 15.2737458781661,
+    "range_pos": 74.63079601134933,
+    "range_is_partial": false,
+    "vol": {
+     "daily_pct": 0.5781932653419675,
+     "annual_pct": 9.178533538963363
+    },
+    "similar": {
+     "date": "2026-11-23",
+     "close": 82435.9921875
+    }
+   },
+   "banknifty": {
+    "name": "BANK NIFTY",
+    "date": "2026-12-29",
+    "last": 62849.75,
+    "change": -542.0,
+    "change_pct": -0.855000847902132,
+    "changes": {
+     "1d": -0.855000847902132,
+     "1w": -0.09092670914797596,
+     "1m": -0.30321337772415413,
+     "6m": 8.0318599103961,
+     "1y": 6.657417895947093
+    },
+    "ma": {
+     "20": 63677.8224609375,
+     "50": 60694.68578125,
+     "200": 57157.1104296875
+    },
+    "rsi14": 50.592523804830655,
+    "high52": 65193.3984375,
+    "low52": 49954.8515625,
+    "from_high_pct": -3.5949168070242954,
+    "from_low_pct": 25.813105302428554,
+    "range_pos": 84.62026296388578,
+    "range_is_partial": false,
+    "vol": {
+     "daily_pct": 0.7720779119272031,
+     "annual_pct": 12.256356886352455
+    },
+    "similar": {
+     "date": "2026-11-27",
+     "close": 63040.8984375
+    }
+   },
+   "niftyit": {
+    "name": "NIFTY IT",
+    "date": "2026-12-29",
+    "last": 31752.099609375,
+    "change": -119.451171875,
+    "change_pct": -0.3747893307572414,
+    "changes": {
+     "1d": -0.3747893307572414,
+     "1w": -3.0227450789504617,
+     "1m": -3.070996217717381,
+     "6m": 16.17677482841011,
+     "1y": -16.81846020971045
+    },
+    "ma": {
+     "20": 33138.5375,
+     "50": 32527.9420703125,
+     "200": 30156.656318359375
+    },
+    "rsi14": 41.862734972691875,
+    "high52": 40301.3984375,
+    "low52": 25699.099609375,
+    "from_high_pct": -21.21340489309168,
+    "from_low_pct": 23.55335436651591,
+    "range_pos": 41.4523772677595,
+    "range_is_partial": false,
+    "vol": {
+     "daily_pct": 1.7579058314402676,
+     "annual_pct": 27.905889949567065
+    },
+    "similar": {
+     "date": "2026-11-23",
+     "close": 31850.80078125
+    }
+   }
+  },
+  "gainers": [
+   {
+    "symbol": "TRENT",
+    "change_pct": 1.65,
+    "last": 3264.0
+   },
+   {
+    "symbol": "BAJAJ-AUTO",
+    "change_pct": 0.94,
+    "last": 10437.0
+   },
+   {
+    "symbol": "SUNPHARMA",
+    "change_pct": 0.86,
+    "last": 2167.5
+   },
+   {
+    "symbol": "JSWSTEEL",
+    "change_pct": 0.69,
+    "last": 1318.9
+   },
+   {
+    "symbol": "BHARTIARTL",
+    "change_pct": 0.39,
+    "last": 1954.0
+   }
+  ],
+  "losers": [
+   {
+    "symbol": "BEL",
+    "change_pct": -3.33,
+    "last": 400.0
+   },
+   {
+    "symbol": "TATACONSUM",
+    "change_pct": -2.58,
+    "last": 1095.8
+   },
+   {
+    "symbol": "HINDALCO",
+    "change_pct": -1.78,
+    "last": 901.7
+   },
+   {
+    "symbol": "CIPLA",
+    "change_pct": -1.68,
+    "last": 1513.0
+   },
+   {
+    "symbol": "SBIN",
+    "change_pct": -1.52,
+    "last": 1085.1
+   }
+  ],
+  "commodities": {
+   "gold": {
+    "name": "Gold (USD/oz)",
+    "last": 3537.0,
+    "change_pct": -0.76
+   },
+   "silver": {
+    "name": "Silver (USD/oz)",
+    "last": 40.65,
+    "change_pct": -1.17
+   },
+   "crude": {
+    "name": "Crude oil WTI (USD/bbl)",
+    "last": 77.43,
+    "change_pct": -1.9
+   },
+   "usdinr": {
+    "name": "USD/INR",
+    "last": 93.68,
+    "change_pct": 0.19
+   }
+  }
+ },
+ "meta": {
+  "en": {
+   "method": "template",
+   "attempts": 0,
+   "violations": [],
+   "note": "no ANTHROPIC_API_KEY; used template"
+  },
+  "hi": {
+   "method": "template",
+   "attempts": 0,
+   "violations": [],
+   "note": "no ANTHROPIC_API_KEY; used template"
+  }
+ },
+ "en": {
+  "title": "NIFTY 50 closes lower at 25,274.85 (-0.46%): market wrap for 29 Dec 2026",
+  "summary": [
+   "NIFTY 50 ended down 0.46% at 25,274.85; SENSEX -0.41%, BANK NIFTY -0.86%, NIFTY IT -0.37%.",
+   "It sits 4.2% below its 52-week high, and RSI is 46 (in the middle zone)."
+  ],
+  "what_happened": [
+   "NIFTY 50 closed at 25,274.85 (-0.46%). SENSEX closed at 82,181.98 (-0.41%). BANK NIFTY closed at 62,849.75 (-0.86%). NIFTY IT closed at 31,752.10 (-0.37%).",
+   "Top NIFTY 50 gainers: TRENT (+1.65%), BAJAJ-AUTO (+0.94%), SUNPHARMA (+0.86%). Top losers: BEL (-3.33%), TATACONSUM (-2.58%), HINDALCO (-1.78%).",
+   "Elsewhere: Gold (USD/oz) 3,537.00 (-0.76%); Silver (USD/oz) 40.65 (-1.17%); Crude oil WTI (USD/bbl) 77.43 (-1.90%); USD/INR 93.68 (+0.19%)."
+  ],
+  "history": [
+   "Over the past week, month, six months and year, NIFTY 50 has moved -1.13%, -1.30%, +5.07% and -2.11%.",
+   "Its 52-week range is 22,179.90 to 26,373.20; today's close is at 74% of that range, 4.2% below the high and 14.0% above the low.",
+   "The index closed below its 20-day average (25,687.95), above its 50-day average (24,852.74), above its 200-day average (24,023.83). Moving averages describe the recent trend; they do not forecast it.",
+   "Last time NIFTY 50 closed near this level was on 23 Nov 2026 (around 25,350).",
+   "Volatility over the last 20 sessions averaged 0.58% a day, or about 9% annualised."
+  ],
+  "news": [
+   {
+    "title": "Gold Dips as Fed Minutes Signal More Interest-Rate Hikes in 2027",
+    "impact": "neutral",
+    "why": "Included for context. Headlines like this can shift sentiment, but a single headline rarely tells the whole story.",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/gold-dips-as-fed-minutes-signal-more-interest-rate-hikes-in-2027-11798663102077.html"
+   },
+   {
+    "title": "Gold Wavers as Traders Look to Fed Minutes for Clues on Rates",
+    "impact": "neutral",
+    "why": "Included for context. Headlines like this can shift sentiment, but a single headline rarely tells the whole story.",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/gold-wavers-as-traders-look-to-fed-minutes-for-clues-on-rates-11798660714031.html"
+   },
+   {
+    "title": "World shares stay down after Fed minutes, oil drops as US inventories rise",
+    "impact": "neutral",
+    "why": "Included for context. Headlines like this can shift sentiment, but a single headline rarely tells the whole story.",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/world-shares-stay-down-after-fed-minutes-oil-drops-as-us-inventories-rise-11798659797641.html"
+   },
+   {
+    "title": "Corn and soybean futures dip as dollar firms, crude sags",
+    "impact": "neutral",
+    "why": "Included for context. Headlines like this can shift sentiment, but a single headline rarely tells the whole story.",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/corn-and-soybean-futures-dip-as-dollar-firms-crude-sags-11798658445210.html"
+   },
+   {
+    "title": "Aluminum Slumps With Market Moving From Shortage to Surplus",
+    "impact": "neutral",
+    "why": "Included for context. Headlines like this can shift sentiment, but a single headline rarely tells the whole story.",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/aluminum-slumps-with-market-moving-from-shortage-to-surplus-11798656351584.html"
+   }
+  ],
+  "pov": {
+   "bull": [
+    "NIFTY 50 is above its 200-day average, which some readers take as a sign the longer trend is intact.",
+    "RSI at 46 is in the middle zone, so the recent move does not look stretched.",
+    "Over six months the index is +5.07%, which shows participation has been broad enough to build gains.",
+    "One optimistic reading is that steady company earnings and regular domestic investor inflows have often supported markets."
+   ],
+   "bear": [
+    "One cautious reading is that global events, higher crude oil or sharp currency moves can unsettle markets quickly."
+   ],
+   "closing": "These are only observations, not advice. Please do your own analysis before making any decision."
+  },
+  "watch": [
+   "Global cues: how US and Asian markets open, since Indian markets often respond to them.",
+   "FII and DII flows, which the exchanges publish after the close.",
+   "Crude oil and USD/INR, which affect inflation expectations and company costs.",
+   "How NIFTY 50 behaves around its 20-day average (25,687.95), a short-term support/resistance reference many chart readers use."
+  ]
+ },
+ "hi": {
+  "title": "NIFTY 50 25,274.85 पर बंद, गिरावट -0.46%: 29 दिसंबर 2026 का बाज़ार सार",
+  "summary": [
+   "NIFTY 50 25,274.85 पर बंद हुआ, 0.46% की गिरावट; SENSEX -0.41%, BANK NIFTY -0.86%, NIFTY IT -0.37%।",
+   "यह अपने 52 हफ़्ते के उच्च स्तर से 4.2% नीचे है, और RSI 46 है (बीच के क्षेत्र में)।"
+  ],
+  "what_happened": [
+   "NIFTY 50 25,274.85 पर बंद (-0.46%)। SENSEX 82,181.98 पर बंद (-0.41%)। BANK NIFTY 62,849.75 पर बंद (-0.86%)। NIFTY IT 31,752.10 पर बंद (-0.37%)।",
+   "NIFTY 50 के टॉप गेनर: TRENT (+1.65%), BAJAJ-AUTO (+0.94%), SUNPHARMA (+0.86%)। टॉप लूज़र: BEL (-3.33%), TATACONSUM (-2.58%), HINDALCO (-1.78%)।",
+   "बाकी बाज़ार: Gold (USD/oz) 3,537.00 (-0.76%); Silver (USD/oz) 40.65 (-1.17%); Crude oil WTI (USD/bbl) 77.43 (-1.90%); USD/INR 93.68 (+0.19%)।"
+  ],
+  "history": [
+   "पिछले हफ़्ते, महीने, छह महीने और साल में NIFTY 50 का बदलाव -1.13%, -1.30%, +5.07% और -2.11% रहा है।",
+   "इसकी 52 हफ़्ते की रेंज 22,179.90 से 26,373.20 है; आज का बंद भाव इस रेंज के 74% पर है, यानी उच्च स्तर से 4.2% नीचे और निम्न स्तर से 14.0% ऊपर।",
+   "सूचकांक 20 दिन के औसत (25,687.95) से नीचे, 50 दिन के औसत (24,852.74) से ऊपर, 200 दिन के औसत (24,023.83) से ऊपर बंद हुआ। मूविंग एवरेज हाल का रुझान बताते हैं, भविष्य का अनुमान नहीं।",
+   "पिछली बार NIFTY 50 इस स्तर के आसपास 23 नवंबर 2026 को बंद हुआ था (लगभग 25,350)।",
+   "पिछले 20 सत्रों में रोज़ का उतार-चढ़ाव औसतन 0.58% रहा, यानी सालाना आधार पर लगभग 9%।"
+  ],
+  "news": [
+   {
+    "title": "Gold Dips as Fed Minutes Signal More Interest-Rate Hikes in 2027",
+    "impact": "neutral",
+    "why": "संदर्भ के लिए शामिल। ऐसी ख़बरें माहौल बदल सकती हैं, पर अकेली हेडलाइन पूरी कहानी कम ही बताती है।",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/gold-dips-as-fed-minutes-signal-more-interest-rate-hikes-in-2027-11798663102077.html"
+   },
+   {
+    "title": "Gold Wavers as Traders Look to Fed Minutes for Clues on Rates",
+    "impact": "neutral",
+    "why": "संदर्भ के लिए शामिल। ऐसी ख़बरें माहौल बदल सकती हैं, पर अकेली हेडलाइन पूरी कहानी कम ही बताती है।",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/gold-wavers-as-traders-look-to-fed-minutes-for-clues-on-rates-11798660714031.html"
+   },
+   {
+    "title": "World shares stay down after Fed minutes, oil drops as US inventories rise",
+    "impact": "neutral",
+    "why": "संदर्भ के लिए शामिल। ऐसी ख़बरें माहौल बदल सकती हैं, पर अकेली हेडलाइन पूरी कहानी कम ही बताती है।",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/world-shares-stay-down-after-fed-minutes-oil-drops-as-us-inventories-rise-11798659797641.html"
+   },
+   {
+    "title": "Corn and soybean futures dip as dollar firms, crude sags",
+    "impact": "neutral",
+    "why": "संदर्भ के लिए शामिल। ऐसी ख़बरें माहौल बदल सकती हैं, पर अकेली हेडलाइन पूरी कहानी कम ही बताती है।",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/corn-and-soybean-futures-dip-as-dollar-firms-crude-sags-11798658445210.html"
+   },
+   {
+    "title": "Aluminum Slumps With Market Moving From Shortage to Surplus",
+    "impact": "neutral",
+    "why": "संदर्भ के लिए शामिल। ऐसी ख़बरें माहौल बदल सकती हैं, पर अकेली हेडलाइन पूरी कहानी कम ही बताती है।",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/aluminum-slumps-with-market-moving-from-shortage-to-surplus-11798656351584.html"
+   }
+  ],
+  "pov": {
+   "bull": [
+    "NIFTY 50 अपने 200 दिन के औसत से ऊपर है, जिसे कुछ लोग लंबे रुझान के मज़बूत रहने का संकेत मानते हैं।",
+    "RSI 46 पर बीच के क्षेत्र में है, यानी हाल की चाल ज़्यादा खिंची हुई नहीं दिखती।",
+    "छह महीने में सूचकांक +5.07% रहा है, जो बताता है कि बढ़त को काफ़ी लोगों का साथ मिला।",
+    "उम्मीद वाला एक नज़रिया यह है कि कंपनियों की स्थिर कमाई और घरेलू निवेशकों के नियमित निवेश ने अक्सर बाज़ार को सहारा दिया है।"
+   ],
+   "bear": [
+    "सावधानी वाला एक नज़रिया यह है कि वैश्विक घटनाएँ, कच्चे तेल की महँगाई या रुपये की तेज़ चाल बाज़ार को जल्दी बेचैन कर सकती हैं।"
+   ],
+   "closing": "ये केवल मेरे अवलोकन हैं, सलाह नहीं। कोई भी निर्णय लेने से पहले कृपया अपना विश्लेषण खुद करें।"
+  },
+  "watch": [
+   "वैश्विक संकेत: अमेरिकी और एशियाई बाज़ार कैसे खुलते हैं, क्योंकि भारतीय बाज़ार अक्सर उन पर प्रतिक्रिया देता है।",
+   "FII और DII का प्रवाह, जिसे एक्सचेंज बंद होने के बाद जारी करते हैं।",
+   "कच्चा तेल और USD/INR, जो महँगाई की उम्मीदों और कंपनियों की लागत पर असर डालते हैं।",
+   "NIFTY 50 अपने 20 दिन के औसत (25,687.95) के आसपास कैसा व्यवहार करता है, जिसे कई चार्ट-पाठक छोटी अवधि का सपोर्ट/रेसिस्टेंस मानते हैं।"
+  ]
+ }
+}
