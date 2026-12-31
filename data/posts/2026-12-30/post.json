@@ -1,0 +1,384 @@
+{
+ "date": "2026-12-30",
+ "source": "fallback",
+ "facts": {
+  "date": "2026-12-30",
+  "source": "fallback",
+  "indices": {
+   "nifty50": {
+    "name": "NIFTY 50",
+    "date": "2026-12-30",
+    "last": 25078.650390625,
+    "change": -196.19921875,
+    "change_pct": -0.7762626554945973,
+    "changes": {
+     "1d": -0.7762626554945973,
+     "1w": -1.517949358277093,
+     "1m": -4.09895913700431,
+     "6m": 4.728925784308613,
+     "1y": -2.8544825437550436
+    },
+    "ma": {
+     "20": 25647.2224609375,
+     "50": 24894.3699609375,
+     "200": 24026.96921875
+    },
+    "rsi14": 41.90108763106944,
+    "high52": 26373.19921875,
+    "low52": 22179.900390625,
+    "from_high_pct": -4.908577140708214,
+    "from_low_pct": 13.069265185813194,
+    "range_pos": 69.12815229283702,
+    "range_is_partial": false,
+    "vol": {
+     "daily_pct": 0.5619654012799737,
+     "annual_pct": 8.920924183256576
+    },
+    "similar": {
+     "date": "2026-11-13",
+     "close": 25144.30078125
+    }
+   },
+   "sensex": {
+    "name": "SENSEX",
+    "date": "2026-12-30",
+    "last": 81546.421875,
+    "change": -635.5546875,
+    "change_pct": -0.7733504523545487,
+    "changes": {
+     "1d": -0.7733504523545487,
+     "1w": -1.5515107843100284,
+     "1m": -4.086755748187654,
+     "6m": 6.2793655907289025,
+     "1y": -3.474582916885216
+    },
+    "ma": {
+     "20": 83498.979296875,
+     "50": 80832.0546875,
+     "200": 77226.0115234375
+    },
+    "rsi14": 41.846365779813155,
+    "high52": 85883.5,
+    "low52": 71292.8828125,
+    "from_high_pct": -5.0499550262856125,
+    "from_low_pct": 14.382275842971271,
+    "range_pos": 70.27488234894108,
+    "range_is_partial": false,
+    "vol": {
+     "daily_pct": 0.5849568022696932,
+     "annual_pct": 9.285901359127147
+    },
+    "similar": {
+     "date": "2026-11-13",
+     "close": 81592.453125
+    }
+   },
+   "banknifty": {
+    "name": "BANK NIFTY",
+    "date": "2026-12-30",
+    "last": 62653.44921875,
+    "change": -196.30078125,
+    "change_pct": -0.3123334321138871,
+    "changes": {
+     "1d": -0.3123334321138871,
+     "1w": -0.13635981008622844,
+     "1m": -3.293398876489173,
+     "6m": 8.533385861148734,
+     "1y": 6.349374639049077
+    },
+    "ma": {
+     "20": 63602.0923828125,
+     "50": 60831.544765625,
+     "200": 57181.46142578125
+    },
+    "rsi14": 49.08358534107191,
+    "high52": 65193.3984375,
+    "low52": 49954.8515625,
+    "from_high_pct": -3.896022112093167,
+    "from_low_pct": 25.420148912588413,
+    "range_pos": 83.33207726704585,
+    "range_is_partial": false,
+    "vol": {
+     "daily_pct": 0.7497788108288198,
+     "annual_pct": 11.902369630552798
+    },
+    "similar": {
+     "date": "2026-11-23",
+     "close": 62585.3515625
+    }
+   },
+   "niftyit": {
+    "name": "NIFTY IT",
+    "date": "2026-12-30",
+    "last": 31749.55078125,
+    "change": -2.548828125,
+    "change_pct": -0.008027274279043262,
+    "changes": {
+     "1d": -0.008027274279043262,
+     "1w": -3.120186782345602,
+     "1m": -5.065817136983741,
+     "6m": 17.423491618432973,
+     "1y": -17.818285245362596
+    },
+    "ma": {
+     "20": 33061.3275390625,
+     "50": 32548.5370703125,
+     "200": 30164.7120703125
+    },
+    "rsi14": 41.843229025718124,
+    "high52": 40301.3984375,
+    "low52": 25699.099609375,
+    "from_high_pct": -21.21972930917604,
+    "from_low_pct": 23.543436399879948,
+    "range_pos": 41.4349222892318,
+    "range_is_partial": false,
+    "vol": {
+     "daily_pct": 1.757976280635811,
+     "annual_pct": 27.9070082958759
+    },
+    "similar": {
+     "date": "2026-11-23",
+     "close": 31850.80078125
+    }
+   }
+  },
+  "gainers": [
+   {
+    "symbol": "POWERGRID",
+    "change_pct": 2.62,
+    "last": 273.7
+   },
+   {
+    "symbol": "WIPRO",
+    "change_pct": 2.6,
+    "last": 187.94
+   },
+   {
+    "symbol": "ULTRACEMCO",
+    "change_pct": 2.39,
+    "last": 11995.0
+   },
+   {
+    "symbol": "BAJFINANCE",
+    "change_pct": 2.3,
+    "last": 1115.4
+   },
+   {
+    "symbol": "GRASIM",
+    "change_pct": 2.14,
+    "last": 3176.0
+   }
+  ],
+  "losers": [
+   {
+    "symbol": "SHRIRAMFIN",
+    "change_pct": -4.06,
+    "last": 818.0
+   },
+   {
+    "symbol": "TATACONSUM",
+    "change_pct": -3.52,
+    "last": 1057.2
+   },
+   {
+    "symbol": "HINDALCO",
+    "change_pct": -2.96,
+    "last": 875.05
+   },
+   {
+    "symbol": "DRREDDY",
+    "change_pct": -2.44,
+    "last": 1324.9
+   },
+   {
+    "symbol": "JSWSTEEL",
+    "change_pct": -2.43,
+    "last": 1286.8
+   }
+  ],
+  "commodities": {
+   "gold": {
+    "name": "Gold (USD/oz)",
+    "last": 3590.8,
+    "change_pct": 1.62
+   },
+   "silver": {
+    "name": "Silver (USD/oz)",
+    "last": 42.58,
+    "change_pct": 5.74
+   },
+   "crude": {
+    "name": "Crude oil WTI (USD/bbl)",
+    "last": 80.56,
+    "change_pct": 5.5
+   },
+   "usdinr": {
+    "name": "USD/INR",
+    "last": 93.58,
+    "change_pct": 0.01
+   }
+  }
+ },
+ "meta": {
+  "en": {
+   "method": "template",
+   "attempts": 0,
+   "violations": [],
+   "note": "no ANTHROPIC_API_KEY; used template"
+  },
+  "hi": {
+   "method": "template",
+   "attempts": 0,
+   "violations": [],
+   "note": "no ANTHROPIC_API_KEY; used template"
+  }
+ },
+ "en": {
+  "title": "NIFTY 50 closes lower at 25,078.65 (-0.78%): market wrap for 30 Dec 2026",
+  "summary": [
+   "NIFTY 50 ended down 0.78% at 25,078.65; SENSEX -0.77%, BANK NIFTY -0.31%, NIFTY IT -0.01%.",
+   "It sits 4.9% below its 52-week high, and RSI is 42 (in the middle zone)."
+  ],
+  "what_happened": [
+   "NIFTY 50 closed at 25,078.65 (-0.78%). SENSEX closed at 81,546.42 (-0.77%). BANK NIFTY closed at 62,653.45 (-0.31%). NIFTY IT closed at 31,749.55 (-0.01%).",
+   "Top NIFTY 50 gainers: POWERGRID (+2.62%), WIPRO (+2.60%), ULTRACEMCO (+2.39%). Top losers: SHRIRAMFIN (-4.06%), TATACONSUM (-3.52%), HINDALCO (-2.96%).",
+   "Elsewhere: Gold (USD/oz) 3,590.80 (+1.62%); Silver (USD/oz) 42.58 (+5.74%); Crude oil WTI (USD/bbl) 80.56 (+5.50%); USD/INR 93.58 (+0.01%)."
+  ],
+  "history": [
+   "Over the past week, month, six months and year, NIFTY 50 has moved -1.52%, -4.10%, +4.73% and -2.85%.",
+   "Its 52-week range is 22,179.90 to 26,373.20; today's close is at 69% of that range, 4.9% below the high and 13.1% above the low.",
+   "The index closed below its 20-day average (25,647.22), above its 50-day average (24,894.37), above its 200-day average (24,026.97). Moving averages describe the recent trend; they do not forecast it.",
+   "Last time NIFTY 50 closed near this level was on 13 Nov 2026 (around 25,144).",
+   "Volatility over the last 20 sessions averaged 0.56% a day, or about 9% annualised."
+  ],
+  "news": [
+   {
+    "title": "Up to 760% returns! Meet the top wealth-creator stocks of the US markets in 2026",
+    "impact": "neutral",
+    "why": "Included for context. Headlines like this can shift sentiment, but a single headline rarely tells the whole story.",
+    "source": "Economic Times",
+    "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/up-to-760-returns-meet-the-top-wealth-creator-stocks-of-the-us-markets-in-2026/slideshow/137206819.cms"
+   },
+   {
+    "title": "Dollar may wrong-foot bears again in 2027, say investors",
+    "impact": "neutral",
+    "why": "Included for context. Headlines like this can shift sentiment, but a single headline rarely tells the whole story.",
+    "source": "Economic Times",
+    "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/dollar-may-wrong-foot-bears-again-in-2027-say-investors/articleshow/137204266.cms"
+   },
+   {
+    "title": "From defensive play to wealth creators: How pharma stocks stole the show in India's equity market in 2026",
+    "impact": "neutral",
+    "why": "Included for context. Headlines like this can shift sentiment, but a single headline rarely tells the whole story.",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/stock-market-news/from-defensive-play-to-wealth-creators-how-pharma-stocks-stole-the-show-in-indias-equity-market-in-2026-11798727565059.html"
+   },
+   {
+    "title": "Crypto hacks got 80% smaller in 2026 — but Binance heist pushed losses to a record $9 billion",
+    "impact": "neutral",
+    "why": "Included for context. Headlines like this can shift sentiment, but a single headline rarely tells the whole story.",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/cryptocurrency/crypto-hacks-got-80-per-cent-smaller-in-2026-but-binance-heist-pushed-losses-to-a-record-9-billion-11798723931833.html"
+   },
+   {
+    "title": "Adani Power and Adani Enterprises among 5 Adani group stocks that surge upto 27% in 2026. Do you hold any of these shares?",
+    "impact": "neutral",
+    "why": "Included for context. Headlines like this can shift sentiment, but a single headline rarely tells the whole story.",
+    "source": "Economic Times",
+    "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-power-and-adani-enterprises-among-5-adani-group-stocks-that-surge-upto-27-in-2026-do-you-hold-any-of-these-shares/slideshow/137202640.cms"
+   }
+  ],
+  "pov": {
+   "bull": [
+    "NIFTY 50 is above its 200-day average, which some readers take as a sign the longer trend is intact.",
+    "RSI at 42 is in the middle zone, so the recent move does not look stretched.",
+    "Over six months the index is +4.73%, which shows participation has been broad enough to build gains.",
+    "One optimistic reading is that steady company earnings and regular domestic investor inflows have often supported markets."
+   ],
+   "bear": [
+    "One cautious reading is that global events, higher crude oil or sharp currency moves can unsettle markets quickly."
+   ],
+   "closing": "These are only observations, not advice. Please do your own analysis before making any decision."
+  },
+  "watch": [
+   "Global cues: how US and Asian markets open, since Indian markets often respond to them.",
+   "FII and DII flows, which the exchanges publish after the close.",
+   "Crude oil and USD/INR, which affect inflation expectations and company costs.",
+   "How NIFTY 50 behaves around its 20-day average (25,647.22), a short-term support/resistance reference many chart readers use."
+  ]
+ },
+ "hi": {
+  "title": "NIFTY 50 25,078.65 पर बंद, गिरावट -0.78%: 30 दिसंबर 2026 का बाज़ार सार",
+  "summary": [
+   "NIFTY 50 25,078.65 पर बंद हुआ, 0.78% की गिरावट; SENSEX -0.77%, BANK NIFTY -0.31%, NIFTY IT -0.01%।",
+   "यह अपने 52 हफ़्ते के उच्च स्तर से 4.9% नीचे है, और RSI 42 है (बीच के क्षेत्र में)।"
+  ],
+  "what_happened": [
+   "NIFTY 50 25,078.65 पर बंद (-0.78%)। SENSEX 81,546.42 पर बंद (-0.77%)। BANK NIFTY 62,653.45 पर बंद (-0.31%)। NIFTY IT 31,749.55 पर बंद (-0.01%)।",
+   "NIFTY 50 के टॉप गेनर: POWERGRID (+2.62%), WIPRO (+2.60%), ULTRACEMCO (+2.39%)। टॉप लूज़र: SHRIRAMFIN (-4.06%), TATACONSUM (-3.52%), HINDALCO (-2.96%)।",
+   "बाकी बाज़ार: Gold (USD/oz) 3,590.80 (+1.62%); Silver (USD/oz) 42.58 (+5.74%); Crude oil WTI (USD/bbl) 80.56 (+5.50%); USD/INR 93.58 (+0.01%)।"
+  ],
+  "history": [
+   "पिछले हफ़्ते, महीने, छह महीने और साल में NIFTY 50 का बदलाव -1.52%, -4.10%, +4.73% और -2.85% रहा है।",
+   "इसकी 52 हफ़्ते की रेंज 22,179.90 से 26,373.20 है; आज का बंद भाव इस रेंज के 69% पर है, यानी उच्च स्तर से 4.9% नीचे और निम्न स्तर से 13.1% ऊपर।",
+   "सूचकांक 20 दिन के औसत (25,647.22) से नीचे, 50 दिन के औसत (24,894.37) से ऊपर, 200 दिन के औसत (24,026.97) से ऊपर बंद हुआ। मूविंग एवरेज हाल का रुझान बताते हैं, भविष्य का अनुमान नहीं।",
+   "पिछली बार NIFTY 50 इस स्तर के आसपास 13 नवंबर 2026 को बंद हुआ था (लगभग 25,144)।",
+   "पिछले 20 सत्रों में रोज़ का उतार-चढ़ाव औसतन 0.56% रहा, यानी सालाना आधार पर लगभग 9%।"
+  ],
+  "news": [
+   {
+    "title": "Up to 760% returns! Meet the top wealth-creator stocks of the US markets in 2026",
+    "impact": "neutral",
+    "why": "संदर्भ के लिए शामिल। ऐसी ख़बरें माहौल बदल सकती हैं, पर अकेली हेडलाइन पूरी कहानी कम ही बताती है।",
+    "source": "Economic Times",
+    "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/up-to-760-returns-meet-the-top-wealth-creator-stocks-of-the-us-markets-in-2026/slideshow/137206819.cms"
+   },
+   {
+    "title": "Dollar may wrong-foot bears again in 2027, say investors",
+    "impact": "neutral",
+    "why": "संदर्भ के लिए शामिल। ऐसी ख़बरें माहौल बदल सकती हैं, पर अकेली हेडलाइन पूरी कहानी कम ही बताती है।",
+    "source": "Economic Times",
+    "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/dollar-may-wrong-foot-bears-again-in-2027-say-investors/articleshow/137204266.cms"
+   },
+   {
+    "title": "From defensive play to wealth creators: How pharma stocks stole the show in India's equity market in 2026",
+    "impact": "neutral",
+    "why": "संदर्भ के लिए शामिल। ऐसी ख़बरें माहौल बदल सकती हैं, पर अकेली हेडलाइन पूरी कहानी कम ही बताती है।",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/stock-market-news/from-defensive-play-to-wealth-creators-how-pharma-stocks-stole-the-show-in-indias-equity-market-in-2026-11798727565059.html"
+   },
+   {
+    "title": "Crypto hacks got 80% smaller in 2026 — but Binance heist pushed losses to a record $9 billion",
+    "impact": "neutral",
+    "why": "संदर्भ के लिए शामिल। ऐसी ख़बरें माहौल बदल सकती हैं, पर अकेली हेडलाइन पूरी कहानी कम ही बताती है।",
+    "source": "LiveMint",
+    "url": "https://www.livemint.com/market/cryptocurrency/crypto-hacks-got-80-per-cent-smaller-in-2026-but-binance-heist-pushed-losses-to-a-record-9-billion-11798723931833.html"
+   },
+   {
+    "title": "Adani Power and Adani Enterprises among 5 Adani group stocks that surge upto 27% in 2026. Do you hold any of these shares?",
+    "impact": "neutral",
+    "why": "संदर्भ के लिए शामिल। ऐसी ख़बरें माहौल बदल सकती हैं, पर अकेली हेडलाइन पूरी कहानी कम ही बताती है।",
+    "source": "Economic Times",
+    "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-power-and-adani-enterprises-among-5-adani-group-stocks-that-surge-upto-27-in-2026-do-you-hold-any-of-these-shares/slideshow/137202640.cms"
+   }
+  ],
+  "pov": {
+   "bull": [
+    "NIFTY 50 अपने 200 दिन के औसत से ऊपर है, जिसे कुछ लोग लंबे रुझान के मज़बूत रहने का संकेत मानते हैं।",
+    "RSI 42 पर बीच के क्षेत्र में है, यानी हाल की चाल ज़्यादा खिंची हुई नहीं दिखती।",
+    "छह महीने में सूचकांक +4.73% रहा है, जो बताता है कि बढ़त को काफ़ी लोगों का साथ मिला।",
+    "उम्मीद वाला एक नज़रिया यह है कि कंपनियों की स्थिर कमाई और घरेलू निवेशकों के नियमित निवेश ने अक्सर बाज़ार को सहारा दिया है।"
+   ],
+   "bear": [
+    "सावधानी वाला एक नज़रिया यह है कि वैश्विक घटनाएँ, कच्चे तेल की महँगाई या रुपये की तेज़ चाल बाज़ार को जल्दी बेचैन कर सकती हैं।"
+   ],
+   "closing": "ये केवल मेरे अवलोकन हैं, सलाह नहीं। कोई भी निर्णय लेने से पहले कृपया अपना विश्लेषण खुद करें।"
+  },
+  "watch": [
+   "वैश्विक संकेत: अमेरिकी और एशियाई बाज़ार कैसे खुलते हैं, क्योंकि भारतीय बाज़ार अक्सर उन पर प्रतिक्रिया देता है।",
+   "FII और DII का प्रवाह, जिसे एक्सचेंज बंद होने के बाद जारी करते हैं।",
+   "कच्चा तेल और USD/INR, जो महँगाई की उम्मीदों और कंपनियों की लागत पर असर डालते हैं।",
+   "NIFTY 50 अपने 20 दिन के औसत (25,647.22) के आसपास कैसा व्यवहार करता है, जिसे कई चार्ट-पाठक छोटी अवधि का सपोर्ट/रेसिस्टेंस मानते हैं।"
+  ]
+ }
+}
